@@ -161,4 +161,4 @@ If you want me to implement any of the extensions above (e.g., local weather ico
 
 ---
 
-Made with care — this README should be a complete starting point. If you want the README to include CLI commands for building a standalone binary (EAS / expo build), or CI setup, tell me and I will add those sections.
+Made with care — this README should be a complete starting point. 
